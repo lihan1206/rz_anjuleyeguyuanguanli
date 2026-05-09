@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+backend/target/
+frontend/dist/
+frontend/node_modules/
+

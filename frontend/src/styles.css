@@ -1,0 +1,265 @@
+:root {
+  --bg-start: #062f2f;
+  --bg-end: #0f766e;
+  --panel: rgba(255, 255, 255, 0.88);
+  --panel-strong: rgba(255, 255, 255, 0.96);
+  --text-strong: #0f172a;
+  --text-soft: #475569;
+  --line: rgba(15, 118, 110, 0.14);
+  --shadow: 0 22px 60px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.16), transparent 30%),
+    linear-gradient(135deg, #e5f7f5 0%, #f7fbfb 40%, #eef6f1 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.workspace-layout {
+  background: transparent;
+}
+
+.app-sider {
+  background:
+    linear-gradient(180deg, rgba(6, 47, 47, 0.98), rgba(15, 118, 110, 0.96)),
+    #062f2f;
+}
+
+.brand {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 18px 12px;
+}
+
+.brand-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.brand-subtitle {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.page-scene {
+  padding: 20px;
+}
+
+.workspace-header {
+  padding: 0 20px;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(15, 118, 110, 0.08);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+}
+
+.workspace-content {
+  flex: 1;
+  overflow: auto;
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.user-chip {
+  cursor: pointer;
+  padding: 6px 0;
+  transition: opacity 0.18s ease;
+}
+
+.user-chip:hover {
+  opacity: 0.84;
+}
+
+.user-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-name {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.user-role {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.2;
+}
+
+.hero-card {
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.74)),
+    rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+}
+
+.page-card {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  border-radius: 20px;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.page-title h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.page-title p {
+  margin: 6px 0 0;
+  color: var(--text-soft);
+}
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.16), transparent 26%),
+    linear-gradient(135deg, #062f2f 0%, #0f766e 50%, #d7efe8 100%);
+}
+
+.login-visual {
+  color: #fff;
+  padding: 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.login-visual h1 {
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.login-visual p {
+  max-width: 520px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.login-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.login-card {
+  width: min(100%, 440px);
+  padding: 32px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(20px);
+}
+
+.login-card h2 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.login-card .sub {
+  color: var(--text-soft);
+  margin-bottom: 28px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat-card {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow);
+  border-radius: 18px;
+}
+
+.section-gap {
+  margin-top: 18px;
+}
+
+.detail-split {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1200px) {
+  .stats-grid,
+  .chart-grid,
+  .detail-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-visual {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-scene {
+    padding: 12px;
+  }
+
+  .stats-grid,
+  .chart-grid,
+  .detail-split {
+    grid-template-columns: 1fr;
+  }
+
+  .login-visual {
+    padding: 28px 24px;
+  }
+
+  .login-panel {
+    padding: 18px;
+  }
+}
